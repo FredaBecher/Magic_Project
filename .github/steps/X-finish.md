@@ -32,3 +32,12 @@ Check out these resources to learn more or get involved:
 - [Take another GitHub Skills course](https://github.com/skills).
 - [Read the GitHub Getting Started docs](https://docs.github.com/en/get-started).
 - To find projects to contribute to, check out [GitHub Explore](https://github.com/explore).
+
+### Want to practice again?
+
+If you'd like to go through this course again to reinforce your learning:
+
+1. Navigate to the **Actions** tab in your repository.
+2. Click on the **Step X, Restart Course** workflow in the left sidebar.
+3. Click the **Run workflow** button, then click the green **Run workflow** button that appears.
+4. Wait about 20 seconds, then refresh the page. The course will reset to the beginning!
